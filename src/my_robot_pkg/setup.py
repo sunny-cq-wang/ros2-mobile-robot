@@ -15,9 +15,9 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='sophia',
-    maintainer_email='sophia@todo.todo',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    maintainer_email='52214044+sunny-cq-wang@users.noreply.github.com',
+    description='A collection of Python-based ROS 2 nodes for mobile robot development and experimentation.',
+    license='MIT',
     extras_require={
         'test': [
             'pytest',
@@ -25,6 +25,9 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'my_first_node = my_robot_pkg.my_first_node:main',
+            'talker = my_robot_pkg.talker:main',
+            'listener = my_robot_pkg.listener:main',
         ],
     },
 )

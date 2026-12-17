@@ -3,9 +3,9 @@
 <package format="3">
   <name>my_robot_pkg</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="sophia@todo.todo">sophia</maintainer>
-  <license>TODO: License declaration</license>
+  <description>A collection of Python-based ROS 2 nodes for mobile robot development and experimentation.</description>
+  <maintainer email="52214044+sunny-cq-wang@users.noreply.github.com">sophia</maintainer>
+  <license>MIT</license>>
 
   <depend>rclpy</depend>
 
