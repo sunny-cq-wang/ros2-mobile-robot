@@ -28,6 +28,10 @@ setup(
             'my_first_node = my_robot_pkg.my_first_node:main',
             'talker = my_robot_pkg.talker:main',
             'listener = my_robot_pkg.listener:main',
+            'add_two_ints_server = my_robot_pkg.add_two_ints_server:main',
+            'add_two_ints_client = my_robot_pkg.add_two_ints_client:main',
+            'fibonacci_action_server = my_robot_pkg.fibonacci_action_server:main',
+            'fibonacci_action_client = my_robot_pkg.fibonacci_action_client:main',
         ],
     },
 )
