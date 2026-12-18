@@ -32,6 +32,7 @@ setup(
             'add_two_ints_client = my_robot_pkg.add_two_ints_client:main',
             'fibonacci_action_server = my_robot_pkg.fibonacci_action_server:main',
             'fibonacci_action_client = my_robot_pkg.fibonacci_action_client:main',
+            'robot_controller = my_robot_pkg.robot_controller:main',
         ],
     },
 )
