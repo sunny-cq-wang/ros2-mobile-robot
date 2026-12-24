@@ -10,6 +10,7 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(example_interfaces REQUIRED)
+find_package(rclcpp_action REQUIRED)
 
 add_executable(my_first_node src/my_first_node.cpp)
 target_link_libraries(my_first_node PUBLIC
@@ -40,12 +41,28 @@ target_link_libraries(add_two_ints_client PUBLIC
   example_interfaces::example_interfaces
 )
 
+add_executable(fibonacci_action_server src/fibonacci_action_server.cpp)
+target_link_libraries(fibonacci_action_server PUBLIC
+  rclcpp::rclcpp
+  rclcpp_action::rclcpp_action
+  example_interfaces::example_interfaces
+)
+
+add_executable(fibonacci_action_client src/fibonacci_action_client.cpp)
+target_link_libraries(fibonacci_action_client PUBLIC
+  rclcpp::rclcpp
+  rclcpp_action::rclcpp_action
+  example_interfaces::example_interfaces
+)
+
 install(TARGETS
   my_first_node
   talker
   listener
   add_two_ints_server
   add_two_ints_client
+  fibonacci_action_server
+  fibonacci_action_client
   DESTINATION lib/${PROJECT_NAME}
 )
 

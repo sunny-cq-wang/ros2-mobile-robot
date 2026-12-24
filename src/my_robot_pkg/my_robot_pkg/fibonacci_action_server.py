@@ -43,7 +43,11 @@ class FibonacciActionServer(Node):
             if goal_handle.is_cancel_requested:
                 goal_handle.canceled()
                 self.get_logger().info('Goal canceled!')
-                return Fibonacci.Result()
+
+                result = Fibonacci.Result()
+                result.sequence = sequence
+
+                return result
 
             # Calculate next Fibonacci number
             sequence.append(sequence[i - 1] + sequence[i - 2])
