@@ -1,0 +1,3 @@
+string sensor_name
+float32 distance
+bool obstacle_detected

@@ -5,11 +5,12 @@
   <version>0.0.0</version>
   <description>A collection of Python-based ROS 2 nodes for mobile robot development and experimentation.</description>
   <maintainer email="52214044+sunny-cq-wang@users.noreply.github.com">sophia</maintainer>
-  <license>MIT</license>>
+  <license>MIT</license>
 
   <depend>rclpy</depend>
   <depend>std_msgs</depend>
   <depend>example_interfaces</depend>
+  <depend>my_robot_interfaces</depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

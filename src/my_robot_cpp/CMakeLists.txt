@@ -11,6 +11,7 @@ find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(example_interfaces REQUIRED)
 find_package(rclcpp_action REQUIRED)
+find_package(my_robot_interfaces REQUIRED)
 
 add_executable(my_first_node src/my_first_node.cpp)
 target_link_libraries(my_first_node PUBLIC
@@ -55,6 +56,12 @@ target_link_libraries(fibonacci_action_client PUBLIC
   example_interfaces::example_interfaces
 )
 
+add_executable(sensor_subscriber src/sensor_subscriber.cpp)
+target_link_libraries(sensor_subscriber PUBLIC
+  rclcpp::rclcpp
+  my_robot_interfaces::my_robot_interfaces__rosidl_typesupport_cpp
+)
+
 install(TARGETS
   my_first_node
   talker
@@ -63,6 +70,7 @@ install(TARGETS
   add_two_ints_client
   fibonacci_action_server
   fibonacci_action_client
+  sensor_subscriber
   DESTINATION lib/${PROJECT_NAME}
 )
 
