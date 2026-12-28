@@ -1,0 +1,6 @@
+string sensor_name
+---
+bool success
+float32 distance
+bool obstacle_detected
+string message

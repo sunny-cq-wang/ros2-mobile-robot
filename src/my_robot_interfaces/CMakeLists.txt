@@ -15,6 +15,7 @@ find_package(rosidl_default_generators REQUIRED)
 # generate custom ROS 2 interfaces
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SensorReading.msg"
+  "srv/GetSensorReading.srv"
 )
 
 ament_export_dependencies(rosidl_default_runtime)

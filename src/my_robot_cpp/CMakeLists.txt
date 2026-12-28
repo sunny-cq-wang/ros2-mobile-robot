@@ -62,6 +62,12 @@ target_link_libraries(sensor_subscriber PUBLIC
   my_robot_interfaces::my_robot_interfaces__rosidl_typesupport_cpp
 )
 
+add_executable(sensor_service_client src/sensor_service_client.cpp)
+target_link_libraries(sensor_service_client PUBLIC
+  rclcpp::rclcpp
+  my_robot_interfaces::my_robot_interfaces__rosidl_typesupport_cpp
+)
+
 install(TARGETS
   my_first_node
   talker
@@ -71,6 +77,7 @@ install(TARGETS
   fibonacci_action_server
   fibonacci_action_client
   sensor_subscriber
+  sensor_service_client
   DESTINATION lib/${PROJECT_NAME}
 )
 
