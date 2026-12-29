@@ -37,7 +37,8 @@ setup(
             'fibonacci_action_client = my_robot_pkg.fibonacci_action_client:main',
             'robot_controller = my_robot_pkg.robot_controller:main',
             'sensor_publisher = my_robot_pkg.sensor_publisher:main',
-            'sensor_service_server = my_robot_pkg.sensor_service_server:main'
+            'sensor_service_server = my_robot_pkg.sensor_service_server:main', 
+            'scan_environment_server = my_robot_pkg.scan_environment_server:main',
         ],
     },
 )

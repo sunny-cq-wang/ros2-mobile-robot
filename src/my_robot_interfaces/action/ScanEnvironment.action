@@ -1,0 +1,13 @@
+# Goal
+uint32 samples_to_collect
+---
+# Result
+float32 min_distance
+float32 max_distance
+uint32 samples_collected
+bool obstacle_detected
+---
+# Feedback
+uint32 samples_collected
+float32 current_distance
+string status

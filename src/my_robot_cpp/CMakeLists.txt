@@ -68,6 +68,13 @@ target_link_libraries(sensor_service_client PUBLIC
   my_robot_interfaces::my_robot_interfaces__rosidl_typesupport_cpp
 )
 
+add_executable(scan_environment_client src/scan_environment_client.cpp)
+target_link_libraries(scan_environment_client PUBLIC
+  rclcpp::rclcpp
+  rclcpp_action::rclcpp_action
+  my_robot_interfaces::my_robot_interfaces__rosidl_typesupport_cpp
+)
+
 install(TARGETS
   my_first_node
   talker
@@ -78,6 +85,7 @@ install(TARGETS
   fibonacci_action_client
   sensor_subscriber
   sensor_service_client
+  scan_environment_client
   DESTINATION lib/${PROJECT_NAME}
 )
 
