@@ -12,7 +12,9 @@ public:
             my_robot_interfaces::msg::SensorReading
         >(
             "sensor_data", 
-            10, 
+            rclcpp::QoS(1)
+                .reliability(rclcpp::ReliabilityPolicy::BestEffort)
+                .durability(rclcpp::DurabilityPolicy::Volatile), 
             std::bind(
                 &SensorSubscriber::topic_callback, 
                 this, 

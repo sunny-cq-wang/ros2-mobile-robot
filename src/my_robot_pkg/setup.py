@@ -39,6 +39,7 @@ setup(
             'sensor_publisher = my_robot_pkg.sensor_publisher:main',
             'sensor_service_server = my_robot_pkg.sensor_service_server:main', 
             'scan_environment_server = my_robot_pkg.scan_environment_server:main',
+            'executor_demo = my_robot_pkg.executor_demo:main',
         ],
     },
 )

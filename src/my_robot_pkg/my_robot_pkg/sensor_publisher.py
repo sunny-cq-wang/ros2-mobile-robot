@@ -1,7 +1,20 @@
 import rclpy
 from rclpy.node import Node
+from rclpy.qos import (
+    QoSProfile, 
+    HistoryPolicy, 
+    ReliabilityPolicy, 
+    DurabilityPolicy
+)
 
 from my_robot_interfaces.msg import SensorReading
+
+qos_profile = QoSProfile(
+    history=HistoryPolicy.KEEP_LAST, 
+    depth=1, 
+    reliability=ReliabilityPolicy.RELIABLE, 
+    durability=DurabilityPolicy.VOLATILE
+)
 
 
 class SensorPublisher(Node):
@@ -11,7 +24,7 @@ class SensorPublisher(Node):
         self.publisher = self.create_publisher(
             SensorReading, 
             'sensor_data', 
-            10
+            qos_profile
         )
 
         self.timer = self.create_timer(
